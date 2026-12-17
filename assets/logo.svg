@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1103 logo">
+<rect width="240" height="240" rx="48" fill="#2a1436"/>
+<circle cx="120" cy="104" r="78" fill="#f5b544" opacity="0.25"/>
+<circle cx="120" cy="104" r="52" fill="#f5b544" opacity="0.35"/>
+<polygon points="88,62 152,62 172,122 68,122" fill="#ffcf87"/>
+<polygon points="88,62 152,62 172,122 68,122" fill="none" stroke="#d98a2b" stroke-width="5" stroke-linejoin="round"/>
+<rect x="115" y="122" width="10" height="52" fill="#d98a2b"/>
+<rect x="82" y="174" width="76" height="12" rx="6" fill="#a0641e"/>
+<path d="M196 44 a26 26 0 1 0 14 40 a32 32 0 1 1 -14 -40z" fill="#f7e3c2"/>
+</svg>
