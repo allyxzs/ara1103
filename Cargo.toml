@@ -1,0 +1,18 @@
+[package]
+name = "ara1103"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1103 Healthy Sleep Support - local wind-down routine builder, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1103"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1103"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
